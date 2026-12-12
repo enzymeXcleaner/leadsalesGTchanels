@@ -1,0 +1,49 @@
+campaign:
+  name: "FMCG distributor prospecting - sample"
+  offer:
+    product_or_service: "Household and personal-care products"
+    website_or_product_sheet: "ADD_URL_OR_FILE"
+    value_proposition: "ADD_APPROVED_VALUE_PROPOSITION"
+    approved_proof_points: []
+    prohibited_claims: []
+  icp:
+    industries: ["FMCG distribution", "consumer goods wholesale"]
+    business_types: ["distributor", "wholesaler", "regional retailer"]
+    geography:
+      country: "Vietnam"
+      regions: ["ADD_PROVINCES_OR_CITIES"]
+    buyer_roles: ["owner", "purchasing manager", "category manager"]
+    positive_signals: ["wholesale activity", "household-care category", "multiple branches"]
+    exclusions: ["existing customers", "competitors", "outside target territory"]
+  research:
+    languages: ["Vietnamese", "English"]
+    preferred_sources: ["first-party company websites", "permitted directories", "human-reviewed map discovery"]
+    prohibited_sources: ["purchased bulk lists", "leaked data", "unauthorized scraping"]
+    freshness_days: 90
+    target_lead_count: 100
+    quality_over_volume: true
+  scoring:
+    model: "default_100_point"
+    bands: {A: "75-100", B: "50-74", C: "0-49"}
+  outreach:
+    language: "Vietnamese"
+    tone: "professional, concise, warm"
+    channels: ["public business email", "contact form"]
+    sequence: ["initial", "follow_up_1", "close_the_loop"]
+    send_automatically: false
+    approval_required: true
+  output:
+    formats: ["csv"]
+    crm: null
+    template_file: null
+  compliance:
+    recipient_jurisdiction: "Vietnam"
+    suppression_file: null
+    retention_days: 180
+    human_review_required: true
+  vm:
+    enabled: false
+    schedule: null
+    max_records_per_run: 100
+    max_runtime_minutes: 30
+    stop_on_captcha_or_access_denial: true
