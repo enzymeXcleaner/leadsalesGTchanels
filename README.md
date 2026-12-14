@@ -5,7 +5,7 @@
 **Free B2B lead generation agent skill for GT/FMCG channels: find distributors, wholesalers, grocery and mini-mart prospects by industry and geography, enrich with source evidence, draft personalized outreach for your approval, export clean CSV.**
 
 ```bash
-npx skills add enzymeXcleaner/leadsalesGTchanels
+npx skills add startoheroproducts/leadsalesGTchanels
 ```
 
 ## What it does
